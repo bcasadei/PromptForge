@@ -1,0 +1,5 @@
+{
+  "name": "PromptForge AI",
+  "description": "An advanced AI prompt generator that transforms simple ideas into high-quality, descriptive prompts for text-to-image, text-to-video, and image-to-video models.",
+  "requestFramePermissions": []
+}
